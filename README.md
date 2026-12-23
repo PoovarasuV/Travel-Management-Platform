@@ -13,7 +13,7 @@ A full-stack web application that manages an employee's **entire official busine
 
 ## Application Screenshots
 
-Explore the BuildPAT application and its major modules.
+Explore the Corporate Travel & Expense Management application and its major modules.
 
 ### Employee Dashboard
 ![Employee Dashboard](screenshots/1.png)
